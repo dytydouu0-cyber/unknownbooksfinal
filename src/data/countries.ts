@@ -1,0 +1,45 @@
+export type Country = { code: string; name: string; currency: string; symbol: string; international: boolean };
+
+// Pothi's published 36-destination DHL list. Country names are normalised for display.
+// Reconfirm destination availability and service level with Pothi before launch.
+export const COUNTRIES: Country[] = [
+  { code: 'IN', name: 'India', currency: 'INR', symbol: '₹', international: false },
+  { code: 'AU', name: 'Australia', currency: 'AUD', symbol: 'A$', international: true },
+  { code: 'AT', name: 'Austria', currency: 'EUR', symbol: '€', international: true },
+  { code: 'BE', name: 'Belgium', currency: 'EUR', symbol: '€', international: true },
+  { code: 'CA', name: 'Canada', currency: 'CAD', symbol: 'C$', international: true },
+  { code: 'HR', name: 'Croatia', currency: 'EUR', symbol: '€', international: true },
+  { code: 'CZ', name: 'Czech Republic', currency: 'CZK', symbol: 'Kč', international: true },
+  { code: 'FI', name: 'Finland', currency: 'EUR', symbol: '€', international: true },
+  { code: 'FR', name: 'France', currency: 'EUR', symbol: '€', international: true },
+  { code: 'DE', name: 'Germany', currency: 'EUR', symbol: '€', international: true },
+  { code: 'GR', name: 'Greece', currency: 'EUR', symbol: '€', international: true },
+  { code: 'HK', name: 'Hong Kong', currency: 'HKD', symbol: 'HK$', international: true },
+  { code: 'HU', name: 'Hungary', currency: 'HUF', symbol: 'Ft', international: true },
+  { code: 'ID', name: 'Indonesia', currency: 'IDR', symbol: 'Rp', international: true },
+  { code: 'IE', name: 'Ireland', currency: 'EUR', symbol: '€', international: true },
+  { code: 'IT', name: 'Italy', currency: 'EUR', symbol: '€', international: true },
+  { code: 'JP', name: 'Japan', currency: 'JPY', symbol: '¥', international: true },
+  { code: 'KR', name: 'Korea', currency: 'KRW', symbol: '₩', international: true },
+  { code: 'LV', name: 'Latvia', currency: 'EUR', symbol: '€', international: true },
+  { code: 'NL', name: 'Netherlands', currency: 'EUR', symbol: '€', international: true },
+  { code: 'NZ', name: 'New Zealand', currency: 'NZD', symbol: 'NZ$', international: true },
+  { code: 'NO', name: 'Norway', currency: 'NOK', symbol: 'kr', international: true },
+  { code: 'PH', name: 'Philippines', currency: 'PHP', symbol: '₱', international: true },
+  { code: 'PL', name: 'Poland', currency: 'PLN', symbol: 'zł', international: true },
+  { code: 'PT', name: 'Portugal', currency: 'EUR', symbol: '€', international: true },
+  { code: 'RO', name: 'Romania', currency: 'RON', symbol: 'lei', international: true },
+  { code: 'RU', name: 'Russia', currency: 'RUB', symbol: '₽', international: true },
+  { code: 'SG', name: 'Singapore', currency: 'SGD', symbol: 'S$', international: true },
+  { code: 'ES', name: 'Spain', currency: 'EUR', symbol: '€', international: true },
+  { code: 'SE', name: 'Sweden', currency: 'SEK', symbol: 'kr', international: true },
+  { code: 'CH', name: 'Switzerland', currency: 'CHF', symbol: 'CHF', international: true },
+  { code: 'TW', name: 'Taiwan', currency: 'TWD', symbol: 'NT$', international: true },
+  { code: 'TH', name: 'Thailand', currency: 'THB', symbol: '฿', international: true },
+  { code: 'TR', name: 'Turkey', currency: 'TRY', symbol: '₺', international: true },
+  { code: 'UA', name: 'Ukraine', currency: 'UAH', symbol: '₴', international: true },
+  { code: 'GB', name: 'United Kingdom', currency: 'GBP', symbol: '£', international: true },
+  { code: 'US', name: 'United States', currency: 'USD', symbol: '$', international: true },
+];
+
+export const getCountry = (code: string) => COUNTRIES.find((country) => country.code === code) ?? COUNTRIES[0];
